@@ -6,13 +6,10 @@
 
 
 ## FORMULA:
-P = I<sup>2</sup>R
-<br> P --> Power (in watts)
-<br> I --> Intensity
-<br> R --> Resistance
-
-## DESIGN STEPS:
-
+A = 2πRH + 2πR<sup>2</sup>
+<br> A --> Area  ( in m<sup>2</sup> )
+<br> H --> Height
+<br> R --> Radius
 ### Step 1:
 Clone the repository from GitHub.
 
