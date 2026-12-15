@@ -1,5 +1,5 @@
-# Ex.05 Design a Website for Server Side Processing
-## Date:30-11-2026
+# Ex.03 Design a Website for Server Side Processing
+## Date:25-10-2026
 
 ## AIM:
  To design a website to calculate the power of a lamp filament in an incandescent bulb in the server side. 
@@ -155,10 +155,12 @@ urlpatterns = [
 ## Output Screenshot
 
 ## SERVER SIDE PROCESSING:
-![alt text](image-1.png)
+<img width="1138" height="202" alt="image" src="https://github.com/user-attachments/assets/0e510311-dcca-48d8-a4d4-767b33831b4b" />
+
 
 ## HOMEPAGE:
-![alt text](image.png)
+<img width="1112" height="502" alt="image" src="https://github.com/user-attachments/assets/7f60b169-570b-41a1-9369-c61078165f55" />
+
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
